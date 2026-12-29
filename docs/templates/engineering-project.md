@@ -2,7 +2,6 @@
 layout: page
 title: Project title
 description: One sentence describing the engineering problem.
-math: true
 ---
 
 ## Objectives

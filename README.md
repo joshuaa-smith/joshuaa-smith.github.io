@@ -22,7 +22,7 @@ Open <http://localhost:4000/>. For a production build, run `JEKYLL_ENV=productio
 - **Professional development.** Add a heading and course details to [`_pages/professional-development.md`](_pages/professional-development.md). For completed work, include the issuer and verified completion date. If you have a certificate you can share, link to its verification page or put the approved PDF in `assets/pdf/`.
 - **Resume.** Add a public copy at `assets/pdf/joshua-smith-resume.pdf`. The [Resume page](_pages/resume.md) automatically shows the PDF preview and direct link when that file is present. Change `resume_pdf` in the page’s front matter if you use another filename.
 
-Use `math: true` in front matter for MathJax, fenced Markdown code blocks with a language name for syntax highlighting, and descriptive alt text for process diagrams stored under `assets/img/`. Reports can go in `assets/pdf/`. For local assets use Jekyll’s `relative_url` filter, for example `[Technical report]({{ '/assets/pdf/report.pdf' | relative_url }})`.
+MathJax is enabled site-wide. Use LaTeX math blocks for equations, fenced Markdown code blocks with a language name for syntax highlighting, and descriptive alt text for diagrams stored under `assets/img/`. For in-page TikZ diagrams, set `tikzjax: true` in front matter. Reports can go in `assets/pdf/`. For local assets use Jekyll’s `relative_url` filter, for example `[Technical report]({{ '/assets/pdf/report.pdf' | relative_url }})`.
 
 Before committing content or assets, verify that courses, project results, and citations are accurate and that reports, code, and research are approved for public release. Keep confidential research and employer material out of the repository.
 

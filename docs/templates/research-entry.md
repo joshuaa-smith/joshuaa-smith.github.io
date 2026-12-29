@@ -2,7 +2,6 @@
 layout: page
 title: Research entry title
 description: One sentence describing the research topic.
-math: true
 ---
 
 ## Research question
