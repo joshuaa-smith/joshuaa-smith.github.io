@@ -12,6 +12,9 @@ on:
       - "_pages/**"
       - "_posts/**"
       - "_projects/**"
+      - "_research/**"
+      - "_sass/**"
+      - ".al-folio-overrides.yml"
       - "assets/**"
       - "Gemfile"
       - "Gemfile.lock"
@@ -28,6 +31,9 @@ on:
       - "_pages/**"
       - "_posts/**"
       - "_projects/**"
+      - "_research/**"
+      - "_sass/**"
+      - ".al-folio-overrides.yml"
       - "assets/**"
       - "Gemfile"
       - "Gemfile.lock"
@@ -44,11 +50,13 @@ jobs:
       - name: Setup Ruby 💎
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.3.5"
+          ruby-version: "3.3.14"
           bundler-cache: true
 
       - name: Run upgrade audit 🧪
-        run: bundle exec al-folio upgrade audit
+        run: |
+          bundle exec al-folio upgrade audit
+          bundle exec al-folio upgrade overrides audit --fail-on-stale
 
       - name: Upload upgrade report 📄
         if: always()
