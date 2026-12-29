@@ -5,6 +5,6 @@ permalink: /
 subtitle: Chemical Engineering Undergraduate · Brigham Young University
 ---
 
-I’m Joshua Smith, a chemical engineering undergraduate at Brigham Young University. I expect to graduate in April 2030.
+I’m pursuing a bachelor’s degree in chemical engineering at Brigham Young University and expect to graduate in April 2030.
 
-I’m building a foundation in chemical engineering and learning how to apply mathematics, chemistry, and computation to engineering problems. I use this portfolio to document my technical work as it becomes available, including how I frame a problem, choose assumptions, and check my results.
+My undergraduate research with Dr. Larry Baxter includes hydrogen combustion experiments and data analysis in Python and Excel. At BYU Continuing Education, I design interactive instructional modules using HTML, CSS, and SmartBuilder.
