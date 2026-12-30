@@ -14,13 +14,13 @@ The model assumes steady-state, isothermal operation, constant volumetric flow, 
 
 $$
 \begin{aligned}
-V_{\mathrm{CSTR}} &= \frac{QX_A}{k(1-X_A)} \\
-V_{\mathrm{PFR}} &= -\frac{Q}{k}\ln(1-X_A) \\
-\tau &= \frac{V}{Q}
+V_{\mathrm{CSTR}} &= \frac{\dot{V}X_A}{k(1-X_A)} \\
+V_{\mathrm{PFR}} &= -\frac{\dot{V}}{k}\ln(1-X_A) \\
+\tau &= \frac{V}{\dot{V}}
 \end{aligned}
 $$
 
-Here, _Q_ is the volumetric flow rate, _Xₐ_ is fractional conversion, _k_ is the first-order rate constant, _V_ is reactor volume, and _τ_ is residence time.
+Here, $\dot{V}$ is the volumetric flow rate, _Xₐ_ is fractional conversion, _k_ is the first-order rate constant, _V_ is reactor volume, and _τ_ is residence time.
 
 ## Method and verification
 
