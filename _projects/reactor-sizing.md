@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Chemical Reactor Sizing and Sensitivity Analysis
-description: MATLAB model comparing the volume and residence time of ideal stirred-tank and plug-flow reactors.
+description: MATLAB model comparing the volume and residence time of ideal continuously stirred tank reactors and plug-flow reactors.
 ---
 
 ## Objective
